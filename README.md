@@ -6,3 +6,7 @@ V6: TTS, 복습 평가 취소, PDF 페이지별 실행 취소 및 단축키, EPU
 V7: SQL Editor에서 setup.sql 실행 후 설정에서 기존 이메일/비밀번호로 로그인. 학습 화면을 나간 뒤 15초마다 동기화. 동일 항목 충돌 시 중단하며 삭제 동기화는 미지원. 공유 기기는 별도 브라우저 프로필 사용 (로그아웃 후 로컬 자료는 남음). 기존 자료 백업 필수. 실제 서버 및 iPad 검증 필요.
 
 V10: Google OAuth login, existing email login and persistent session. Enable Google provider in Supabase and allow https://mintpink-hub.github.io/moa-study/ as a redirect URL. No SQL changes.
+
+V12.1: 홈 상단 새로고침 버튼 추가. 로컬 저장 후 페이지를 다시 불러옵니다.
+
+V12.2: 교재별 암기장, 기본 접힌 단어 및 페이지 목록, 검색, 교재별 복습. 기존 카드 ID 및 복습 기록 유지.
