@@ -10,3 +10,5 @@ V10: Google OAuth login, existing email login and persistent session. Enable Goo
 V12.1: 홈 상단 새로고침 버튼 추가. 로컬 저장 후 페이지를 다시 불러옵니다.
 
 V12.2: 교재별 암기장, 기본 접힌 단어 및 페이지 목록, 검색, 교재별 복습. 기존 카드 ID 및 복습 기록 유지.
+
+V12.5: Home shortcuts, independent local planner preferences, preview before adding schedules, note editing and synchronized soft deletion.
