@@ -4,3 +4,5 @@ Upload all files to the root of a GitHub repository. Settings > Pages > Deploy f
 V6: TTS, 복습 평가 취소, PDF 페이지별 실행 취소 및 단축키, EPUB/DOCX/TXT/이미지 열람. DOCX는 텍스트만 표시. EPUB 및 WORD는 CDN 연결 필요. Supabase 미연결. 실제 iPad 테스트 필요.
 
 V7: SQL Editor에서 setup.sql 실행 후 설정에서 기존 이메일/비밀번호로 로그인. 학습 화면을 나간 뒤 15초마다 동기화. 동일 항목 충돌 시 중단하며 삭제 동기화는 미지원. 공유 기기는 별도 브라우저 프로필 사용 (로그아웃 후 로컬 자료는 남음). 기존 자료 백업 필수. 실제 서버 및 iPad 검증 필요.
+
+V10: Google OAuth login, existing email login and persistent session. Enable Google provider in Supabase and allow https://mintpink-hub.github.io/moa-study/ as a redirect URL. No SQL changes.
