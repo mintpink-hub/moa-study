@@ -45,3 +45,22 @@ body:not(:has(#studyViewer)) #moaExtras{gap:0;border:1px solid #e4dcef;border-ra
 
 /* Top controls: separate touch targets, no clipping */
 #studyViewer .viewerDock{padding:4px 0;overflow:visible}#studyViewer .dockBar{display:flex;justify-content:flex-end;gap:12px;width:auto;max-width:100%;border:0;background:transparent;overflow:visible;flex-wrap:wrap}#studyViewer .dockBar button{width:auto;min-width:64px;min-height:48px;height:48px;padding:0 12px;border:1px solid #e4dcef;border-radius:8px;background:white;touch-action:manipulation}#studyViewer .dockBar button+button{border-left:1px solid #e4dcef}#studyViewer .zoomControls{gap:12px;overflow:visible}#studyViewer .zoomControls button{min-height:48px;min-width:48px;touch-action:manipulation}body:not(:has(#studyViewer)) #moaExtras{top:max(8px,env(safe-area-inset-top));bottom:auto;right:12px;gap:12px;border:0;background:transparent;overflow:visible}body:not(:has(#studyViewer)) #moaExtras button{height:48px;border:1px solid #e4dcef;border-radius:8px;background:white;touch-action:manipulation}body:not(:has(#studyViewer)){padding-top:64px;padding-bottom:0}
+
+/* v13.2.7: separated top utilities and accessible purple bottom navigation */
+#studyViewer .viewerDock{margin-bottom:12px;padding:0;flex-shrink:0}
+#studyViewer .dockBar{justify-content:flex-end;gap:12px}
+#studyViewer .dockBar button{font-size:16px;min-width:88px;color:#7954a4}
+#studyViewer .viewerBottom{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;overflow:visible;padding:4px 0 16px;min-height:48px;flex-shrink:0}
+#studyViewer .bottomZoom,#studyViewer .pageNav{display:flex;align-items:center;gap:10px;flex-wrap:wrap;min-width:0;max-width:100%;font-size:16px}
+#studyViewer .pageNav{margin-left:auto;flex-wrap:nowrap}
+#studyViewer #zoomPanel{margin:0;width:auto;max-width:100%;min-width:0}
+#studyViewer .zoomControls{justify-content:flex-start;gap:10px;margin:0;flex-wrap:wrap}
+#studyViewer .viewerBottom button,#studyViewer #pn{box-sizing:border-box;height:48px;min-height:48px;font-size:16px;touch-action:manipulation;margin:0}
+#studyViewer #pn{width:68px;text-align:center}
+#studyViewer #prev,#studyViewer #next,#studyViewer #zoomOpen,#studyViewer #zm,#studyViewer #zp,#studyViewer #vb,#studyViewer #vu,#studyViewer #vr,#studyViewer #moreTools{background:#eee7f6;color:#7954a4;border:1px solid #e4dcef;font-weight:600}
+#studyViewer #prev,#studyViewer #next{width:48px;min-width:48px;font-size:30px;line-height:1;padding:0}
+#studyViewer #zoomOpen,#studyViewer #zm,#studyViewer #zp{min-width:48px;font-size:24px;line-height:1}
+#studyViewer #zoomOpen[aria-expanded=false]{font-size:16px}
+#studyViewer #zl{font-size:16px;min-width:44px;text-align:center}
+#studyViewer #vs{max-width:100%;bottom:0;right:4px}
+#studyViewer .viewerBottom button:active,#studyViewer #vb:active{background:#d8c9e9}
