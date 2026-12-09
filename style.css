@@ -79,3 +79,5 @@ body:not(:has(#studyViewer)) #moaExtras{gap:0;border:1px solid #e4dcef;border-ra
 #studyViewer #bottomControls{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;min-width:0;padding:4px 0 8px}
 #studyViewer #bottomControls[hidden]{display:none!important}
 #studyViewer #cancelTool{background:#eee7f6;color:#7954a4;border:1px solid #e4dcef}
+
+.sentenceFlash{width:min(100%,850px);white-space:pre-wrap;overflow-wrap:anywhere;font-size:clamp(18px,3vw,28px)!important;line-height:1.6}.vocabRow textarea{width:100%;min-height:55px}.vocabDialog select,.vocabDialog input[name=group]{min-height:44px}
