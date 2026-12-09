@@ -81,3 +81,18 @@ body:not(:has(#studyViewer)) #moaExtras{gap:0;border:1px solid #e4dcef;border-ra
 #studyViewer #cancelTool{background:#eee7f6;color:#7954a4;border:1px solid #e4dcef}
 
 .sentenceFlash{width:min(100%,850px);white-space:pre-wrap;overflow-wrap:anywhere;font-size:clamp(18px,3vw,28px)!important;line-height:1.6}.vocabRow textarea{width:100%;min-height:55px}.vocabDialog select,.vocabDialog input[name=group]{min-height:44px}
+
+/* Music dialog alignment */
+#moaMusicDialog{padding:24px;gap:14px;max-height:calc(100dvh - 32px);overflow:auto;margin:auto}#moaMusicDialog .musicHead{min-height:44px;align-items:center}#moaMusicDialog h2{line-height:1.25}#moaMusicClose,#moaPrev,#moaNext{display:grid;place-items:center;flex:0 0 44px;width:44px;height:44px;min-height:44px;padding:0;line-height:1;border-radius:10px} .musicX{position:relative;width:18px;height:18px}.musicX:before,.musicX:after{content:"";position:absolute;left:8px;top:1px;width:2px;height:16px;background:currentColor;border-radius:1px;transform:rotate(45deg)}.musicX:after{transform:rotate(-45deg)}#moaPlay{display:flex;align-items:center;justify-content:center;gap:8px;flex:0 0 116px;width:116px;height:48px;padding:0;line-height:1.2;white-space:nowrap;border-radius:10px}.musicPlayIcon{display:block;width:16px;height:16px;position:relative;flex:none}.musicPlayIcon:before{content:"";position:absolute;left:4px;top:1px;border-left:11px solid currentColor;border-top:7px solid transparent;border-bottom:7px solid transparent}.isPlaying .musicPlayIcon:before{left:3px;top:1px;width:4px;height:14px;border:0;background:currentColor;box-shadow:7px 0 currentColor;border-radius:1px}.musicPlayback{flex-wrap:nowrap;gap:12px}.musicVolume{min-width:0}.musicVolume input{padding:0;margin:0;flex:1}.musicOptions{flex-wrap:nowrap}.musicOptions label{margin-left:auto;display:flex;align-items:center;gap:8px}.musicOptions select{height:44px;padding:0 10px}.musicUpload{height:52px}#moaDelete{height:44px;padding:0 12px}#moaMusicDialog small{line-height:1.5;border-top:1px solid #e4dbea;padding-top:12px}@media(max-width:380px){#moaMusicDialog{padding:16px}#moaMusicDialog h2{font-size:19px}#moaPlay{flex-basis:108px;width:108px}}
+
+/* Music rectangular controls */
+#moaMusicDialog{width:min(480px,92vw);border-radius:16px}
+#moaMusicDialog button,#moaMusicDialog select,#moaMusicDialog .musicUpload{border-radius:8px;box-sizing:border-box;margin:0}
+#moaMusicDialog #moaPlay{height:44px;min-height:44px;flex:0 0 116px;width:116px}
+#moaMusicDialog #moaPrev,#moaMusicDialog #moaNext,#moaMusicDialog #moaMusicClose{background:white;color:#7954a4;border:1px solid #ded5e7}
+#moaMusicDialog .musicPlayback{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#moaMusicDialog #moaRepeat{height:44px;min-height:44px;min-width:0;flex:1;padding:0 8px;color:#7954a4;background:white;font-size:14px}
+#moaMusicDialog .musicVolume{display:flex;align-items:center;gap:12px;width:100%;min-height:36px;flex:none}
+#moaVolValue{min-width:42px;text-align:right;font-variant-numeric:tabular-nums;color:#7954a4;font-size:14px}
+#moaMusicDialog #moaDelete{align-self:flex-end;margin:0}
+@media(max-width:390px){#moaMusicDialog #moaRepeat{flex:1 0 100%}}
