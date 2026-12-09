@@ -64,3 +64,18 @@ body:not(:has(#studyViewer)) #moaExtras{gap:0;border:1px solid #e4dcef;border-ra
 #studyViewer #zl{font-size:16px;min-width:44px;text-align:center}
 #studyViewer #vs{max-width:100%;bottom:0;right:4px}
 #studyViewer .viewerBottom button:active,#studyViewer #vb:active{background:#d8c9e9}
+/* v13.2.8: consistent toolbar typography and compact purple dialogs */
+#studyViewer .viewerTools button,#studyViewer .viewerTools #vu,#studyViewer .viewerTools #vr{font-size:16px;font-weight:500;line-height:1.25;min-height:48px;height:48px;padding:8px 12px;box-sizing:border-box;touch-action:manipulation}
+#studyViewer .viewerTools #vr,#studyViewer .viewerTools #bl,#studyViewer .viewerTools #moreTools{min-width:48px;font-size:20px}
+#studyViewer .viewerTools{gap:8px}#studyViewer #tools{gap:8px}
+.vocabChoice{width:min(460px,90vw);padding:20px;border-radius:20px}.vocabChoiceHead{display:grid;grid-template-columns:44px 1fr 44px;align-items:center;gap:8px}.vocabChoiceHead h3{grid-column:2;margin:0;font-size:20px}.vocabChoiceHead button{grid-column:3;width:44px;height:44px;padding:0;font-size:24px;background:#eee7f6;color:#7954a4;border:0}.vocabChoices{margin:16px 0 0;gap:12px}.vocabChoices button{background:#eee7f6;color:#7954a4;border:1px solid #e4dcef;font-size:16px;font-weight:500;min-height:64px}
+#moaMusicDialog{box-sizing:border-box;width:min(440px,92vw);padding:22px;background:#faf7fd;color:#604b75;border:1px solid #e4dcef;border-radius:24px;box-shadow:0 12px 36px #604b7520}#moaMusicDialog[open]{display:flex;flex-direction:column;gap:14px}#moaMusicDialog .musicHead{display:flex;align-items:center;justify-content:space-between;gap:8px}#moaMusicDialog h2{margin:0;color:#7954a4;font-size:22px}#moaMusicClose{min-width:44px;height:44px;padding:0;font-size:24px;color:#7954a4;background:white}#moaMusicDialog p{margin:0}.musicSubtitle,#moaMusicDialog small{color:#81738e;font-size:13px}#moaTrack{width:100%;min-height:48px;background:#eee5f6;color:#604b75;border:1px solid #d5c2e8;border-radius:12px;padding:10px;font-size:16px}.musicPlayback,.musicOptions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}#moaPlay{background:#7954a4;color:white;border:0;min-height:48px;font-size:16px}.musicVolume{display:flex;align-items:center;gap:8px;flex:1;min-width:120px}.musicVolume input{width:100%;min-width:0;accent-color:#9474b4}.musicOptions button,.musicOptions select{min-height:44px;color:#7954a4}.musicUpload{position:relative;display:flex;align-items:center;justify-content:center;min-height:52px;border:1px dashed #cdbbdf;border-radius:12px;background:white;color:#7954a4;text-align:center;padding:8px;box-sizing:border-box}.musicUpload input{position:absolute;inset:0;opacity:0;width:100%;height:100%;cursor:pointer}#moaDelete{align-self:flex-end;min-height:44px;color:#7954a4}#moaTracks[hidden]{display:none!important}
+
+/* v13.2.9: collapse the entire bottom toolbar */
+#studyViewer .viewerBottom{display:flex;flex-direction:column;align-items:stretch;gap:4px;min-height:0;padding:0 0 env(safe-area-inset-bottom,0px);overflow:visible}
+#studyViewer #zoomOpen{display:flex;align-items:center;justify-content:center;align-self:center;width:64px;height:44px;min-height:44px;padding:0;margin:0;line-height:1;flex:none}
+#studyViewer #zoomOpen svg{display:block;flex:none;pointer-events:none}
+#studyViewer #zoomOpen[aria-expanded=false] svg{transform:rotate(180deg)}
+#studyViewer #bottomControls{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px;min-width:0;padding:4px 0 8px}
+#studyViewer #bottomControls[hidden]{display:none!important}
+#studyViewer #cancelTool{background:#eee7f6;color:#7954a4;border:1px solid #e4dcef}
