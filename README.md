@@ -14,3 +14,4 @@ V12.2: 교재별 암기장, 기본 접힌 단어 및 페이지 목록, 검색, �
 V12.5: Home shortcuts, independent local planner preferences, preview before adding schedules, note editing and synchronized soft deletion.
 
 V13.7.3: 노트 툴바 상단 고정 보강(타이머 버튼과 겹침 방지, 학습 노트 패널 툴바 고정), 내 교재 삭제(개별/선택 삭제, 기기 간 삭제 동기화, 클라우드 파일 정리). setup.sql 변경 없음.
+V13.7.4: 타이머·음악 버튼을 왼쪽 하단 플로팅으로 이동, 교재/폴더 앞뒤 위치 이동(메뉴·드래그), 정렬 번호 제거.
