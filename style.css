@@ -130,3 +130,28 @@ body:not(:has(#studyViewer)) #moaExtras{gap:0;border:1px solid #e4dcef;border-ra
 #libFolders{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,180px),220px));justify-content:start}#libBooks{grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),260px));justify-content:start}#libFolders:empty,#libBooks:empty{display:none}.libraryFolder{min-height:110px}.libraryFolderOpen{min-height:90px}.libraryTools>*{height:40px}.libraryUpload input{display:none!important}.libraryBookTop label[hidden]{display:none!important}.homeContinue{margin-top:22px;max-width:850px}.homeContinueHead{justify-content:space-between;flex-wrap:wrap}.homeContinueHead select{max-width:100%;width:240px}.homeContinueCard{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.homeBookIcon{background:#e8def3;color:#79539e;border-radius:8px;padding:14px;font-size:30px}.homeBookInfo{flex:1;min-width:140px;display:grid;gap:8px;overflow-wrap:anywhere}.homeBookActions{flex-wrap:wrap}.homeBookActions [data-continue]{background:#79539e;color:white}.mdTools{gap:5px}.mdTools button,.mdTools select{min-height:38px;padding:6px 10px}@media(max-width:600px){#libFolders,#libBooks{grid-template-columns:repeat(2,minmax(0,1fr))}.homeBookActions{width:100%}}
 
 .mdBlockGrip{position:fixed;z-index:90;width:28px;min-width:0;padding:3px 0;border:1px solid #ded3ed;background:#f6f0fb;color:#79539e;border-radius:7px;touch-action:manipulation;line-height:26px}.mdBlockGrip[hidden]{display:none!important}.mdMapSelected{outline:2px solid #a48ac5;outline-offset:2px}.mdMapTools [hidden]{display:none!important}
+
+/* Compact shared block toolbar */
+.mdMapActions{width:max-content;flex-wrap:nowrap;align-items:center;gap:2px;padding:3px 5px;border-radius:9px;box-shadow:0 3px 12px #39274a20;overflow:visible}
+.mdMapActions>button{display:grid;place-items:center;min-height:34px;height:34px;min-width:34px;width:34px;padding:0;border:0;background:transparent;border-radius:6px;box-shadow:none;color:#665775}
+.mdMapActions>button svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.mdMapActions>button:hover,.mdMapActions>button:focus-visible,.mdMapActions>button[aria-expanded=true]{background:#eee7f5}
+.mdMapActions>button.mdObjectDelete{color:#b84657;margin-left:3px}
+.mdMapMore{position:absolute;right:0;top:calc(100% + 5px);width:160px;padding:4px;background:var(--surface,#fff);border:1px solid #ddd5e8;border-radius:9px;box-shadow:0 4px 16px #39274a22;max-height:45vh;overflow:auto}
+.mdMapMore.above{top:auto;bottom:calc(100% + 5px)}
+.mdMapMore button{display:block;width:100%;text-align:left;border:0;background:transparent;min-height:32px;padding:6px 9px;font-size:13px;border-radius:5px;box-shadow:none}
+.mdMapMore button:hover{background:#eee7f5}
+.mdMapActions button[hidden],.mdMapMore[hidden]{display:none!important}
+@media(pointer:coarse){.mdMapActions>button{width:40px;min-width:40px;height:40px;min-height:40px}.mdMapMore button{min-height:44px}}
+@media(max-width:340px){.mdMapActions>button{width:34px;min-width:34px}}
+/* Aligned conversion results and viewport-safe controls */
+.mdConvertDialog{width:min(880px,calc(100vw - 24px));max-height:calc(100dvh - 24px);padding:clamp(12px,3vw,24px);overflow:auto;box-sizing:border-box}
+.mdConvertDialog #cvPreview{max-height:48dvh!important;overflow:auto;min-width:0;padding:8px;border:1px solid #e4dcef;border-radius:8px}
+.mdConvertDialog label[hidden]{display:none!important}
+#mdEditor .mdAligned,.mdConvertDialog .mdAligned{table-layout:fixed;max-width:100%;border-collapse:collapse;box-sizing:border-box;margin:6px 0 14px}
+#mdEditor .mdAligned td,#mdEditor .mdAligned th,.mdConvertDialog .mdAligned td,.mdConvertDialog .mdAligned th{min-width:0;overflow-wrap:anywhere;word-break:normal;vertical-align:top;text-align:left;padding:7px 9px;border:1px solid #ded5e7;box-sizing:border-box}
+.mdConvertDialog h3,#mdEditor h3{overflow-wrap:anywhere}
+.mdConvertDialog #cvPreview h3{font-size:15px;margin:10px 0 4px;padding:5px 8px;border-radius:4px}
+.mdMapActions{max-width:calc(100vw - 16px);box-sizing:border-box}
+.mdMapMore{max-width:calc(100vw - 24px);overscroll-behavior:contain}
+@media(max-width:360px){.mdMapActions>button{width:30px;min-width:30px}.mdMapActions{gap:1px;padding:3px}}
