@@ -1,0 +1,5 @@
+(function(){
+  window.moaEnglishText=function(value){return String(value||'').split(/[\n—–:：]/).map(s=>s.replace(/[가-힣ㄱ-ㅎㅏ-ㅣ]+.*$/u,'').trim().replace(/[\s(/-]+$/,'')).filter(s=>/[a-zA-Z]/.test(s)).join(' ').trim()};
+  window.moaSpeakEnglish=function(value){const text=moaEnglishText(value);if(!text||!window.speechSynthesis||!window.SpeechSynthesisUtterance)return false;const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=1;const voice=speechSynthesis.getVoices().find(v=>v.lang==='en-US');if(voice)u.voice=voice;speechSynthesis.cancel();speechSynthesis.speak(u);return true};
+  document.addEventListener('click',function(e){const el=e.target.closest?.('#mdEditor');if(!el||e.defaultPrevented||e.detail>1||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||!getSelection()?.isCollapsed)return;const t=e.target;if(t.closest('button,a,input,textarea,.mdSource,.mdMap'))return;const cell=t.closest('td,th');const block=t.closest('p,li,h1,h2,h3,h4')||cell;if(!block||block.querySelector('.knMask:not(.revealed)')||t.closest('.knMask:not(.revealed)'))return;const mask=t.closest('.knMask');if(mask)return;moaSpeakEnglish(block.innerText);},true);
+})();
