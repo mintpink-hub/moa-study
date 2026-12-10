@@ -12,3 +12,5 @@ V12.1: 홈 상단 새로고침 버튼 추가. 로컬 저장 후 페이지를 다
 V12.2: 교재별 암기장, 기본 접힌 단어 및 페이지 목록, 검색, 교재별 복습. 기존 카드 ID 및 복습 기록 유지.
 
 V12.5: Home shortcuts, independent local planner preferences, preview before adding schedules, note editing and synchronized soft deletion.
+
+V13.7.3: 노트 툴바 상단 고정 보강(타이머 버튼과 겹침 방지, 학습 노트 패널 툴바 고정), 내 교재 삭제(개별/선택 삭제, 기기 간 삭제 동기화, 클라우드 파일 정리). setup.sql 변경 없음.
