@@ -157,3 +157,18 @@ body:not(:has(#studyViewer)) #moaExtras{gap:0;border:1px solid #e4dcef;border-ra
 @media(max-width:360px){.mdMapActions>button{width:30px;min-width:30px}.mdMapActions{gap:1px;padding:3px}}
 
 .mdFloatingTable{display:block!important;width:max-content;max-width:calc(100vw - 16px);padding:4px;z-index:80}.mdFloatingTable[hidden]{display:none!important}.mdTableBar{display:flex;gap:2px}.mdTableBar button{border:0;background:transparent;color:#79539e;min-width:34px;min-height:34px;padding:3px;font-size:19px}.mdTableBar button:hover{background:#eee6f6}.mdFloatingTable #mdTableActions{position:static;box-shadow:none;border:0;min-width:0;max-height:30dvh;overflow:auto}.mdFloatingTable #mdTableActions button{white-space:normal;font-size:13px}.mdDoc,#mdEditor{min-width:0;max-width:100%;box-sizing:border-box}#mdEditor table{max-width:100%;overflow-wrap:anywhere}@media(pointer:coarse){.mdTableBar button{min-width:42px;min-height:42px}}
+
+/* Folder actions and deletion confirmation */
+.libraryFolder details{top:10px;right:10px;max-width:calc(100% - 20px)}
+.libraryFolder details summary{display:flex;align-items:center;justify-content:center;width:36px;height:36px;padding:0;box-sizing:border-box;margin-left:auto;border-radius:8px;font-size:20px;line-height:1}
+.libraryFolder details summary::-webkit-details-marker{display:none}
+.libraryFolder details[open]{width:min(156px,calc(100% - 20px));box-sizing:border-box;padding:6px;box-shadow:0 6px 20px #51465e22;z-index:10}
+.libraryFolder details button{box-sizing:border-box;text-align:left;min-height:38px;padding:8px 10px;margin:2px 0;font-size:13px;white-space:normal;overflow-wrap:anywhere}
+.libraryFolder details button[data-act="delete"]{color:#a33b49;background:#fff1f2;border-color:#efd1d6;margin-top:6px}
+.libraryFolderOpen strong{max-width:100%;overflow-wrap:anywhere}
+.moaConfirm.folderDeleteConfirm{width:min(400px,calc(100vw - 32px));padding:24px;text-align:left}
+.folderDeleteConfirm h3{font-size:19px;line-height:1.4;margin:0 0 12px}
+.folderDeleteConfirm p{margin:0;line-height:1.65;overflow-wrap:anywhere;color:#716779}
+.folderDeleteConfirm .moaConfirmActions{gap:10px;margin-top:24px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.folderDeleteConfirm .moaConfirmActions button{width:100%;margin:0;padding:10px 6px;font-size:14px;min-height:44px}
+.folderDeleteConfirm .moaConfirmActions [data-yes]{background:#a33b49;border-color:#a33b49;color:white}
