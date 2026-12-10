@@ -171,3 +171,23 @@ body:not(:has(#studyViewer)) #moaExtras{gap:0;border:1px solid #e4dcef;border-ra
 body:not(:has(#studyViewer)) #moaExtras{top:auto;bottom:max(12px,env(safe-area-inset-bottom));left:12px;right:auto;gap:8px}
 body:not(:has(#studyViewer)) #moaExtras button{box-shadow:0 2px 10px #3b2a5022}
 body:not(:has(#studyViewer)){padding-top:0;padding-bottom:84px}
+/* v13.7.5 — iPad safe toolbar, collapsible navigation, touch reorder. */
+#moaSideToggle{position:fixed;top:max(8px,env(safe-area-inset-top));left:166px;z-index:40;width:36px;min-height:44px;padding:4px;background:#eee8f5;color:#826ba2}
+body.moaSideClosed>aside{display:none}body.moaSideClosed #moaSideToggle{left:6px}body.moaSideClosed>main{max-width:none;padding-left:48px}body.moaSideClosed .mdDoc{max-width:none}
+body:not(.moaSideClosed)>aside>h2{padding-right:20px}
+.mdDoc .mdSticky,.mdDoc .mdSticky.stuck{top:0;padding:12px 0 6px;background:linear-gradient(#eee8f5 0 12px,#faf8fc 12px)}
+@media(pointer:coarse){.mdDoc .mdSticky,.mdDoc .mdSticky.stuck{padding-top:calc(32px + env(safe-area-inset-top,0px));background:linear-gradient(#eee8f5 0 calc(32px + env(safe-area-inset-top,0px)),#faf8fc calc(32px + env(safe-area-inset-top,0px)));touch-action:manipulation}.mdTools button,.mdTools select{min-height:44px;touch-action:manipulation}}
+.moaBookGrip{touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;background:#f4eef9;color:#826ba2;min-width:44px;padding:4px}.moaDragging{opacity:.55}.moaDropTarget{outline:3px solid #b39dce;outline-offset:2px}
+.moaScrollRail{display:none;position:fixed;top:52%;transform:translateY(-50%);z-index:35;gap:5px}.moaNoteOpen .moaScrollRail{display:grid}.moaScrollRail.left{left:209px}.moaScrollRail.right{right:4px}.moaSideClosed .moaScrollRail.left{left:4px}.moaScrollRail button{width:36px;min-height:44px;padding:3px;touch-action:none;user-select:none;-webkit-user-select:none;color:#826ba2;background:#f8f5fb}body.moaNoteOpen>main{padding-left:48px;padding-right:48px}
+@media(max-width:650px){#moaSideToggle{left:auto;right:8px}body.moaSideClosed #moaSideToggle{left:6px;right:auto}.moaScrollRail.left{left:4px}body:not(.moaSideClosed)>aside>h2{padding-right:45px}body.moaNoteOpen>main{padding-left:44px;padding-right:44px}}
+body:has(#studyViewer) #moaSideToggle,body:has(#loginGate:not([hidden])) #moaSideToggle,body:has(#loginGate:not([hidden])) .moaScrollRail{display:none}
+
+/* v13.7.7: right-only scroll controls and upper-left music/clock. */
+body:not(:has(#studyViewer)) #moaExtras{top:calc(8px + env(safe-area-inset-top,0px));bottom:auto;left:12px;right:auto;gap:0}
+body:not(:has(#studyViewer)) #moaExtras button{min-width:64px}
+body:not(:has(#studyViewer)){padding-top:calc(60px + env(safe-area-inset-top,0px));padding-bottom:0}
+body:not(:has(#studyViewer)) #moaSideToggle{top:calc(68px + env(safe-area-inset-top,0px))}
+body.moaNoteOpen>main{padding-left:28px;padding-right:48px}
+body.moaSideClosed.moaNoteOpen>main{padding-left:48px}
+@media(max-width:650px){body.moaNoteOpen>main{padding-left:14px;padding-right:44px}body.moaSideClosed.moaNoteOpen>main{padding-left:48px}}
+body:has(#loginGate:not([hidden])) #moaExtras{display:none}
