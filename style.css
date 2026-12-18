@@ -267,8 +267,8 @@ body:not(.moaSideClosed)>aside{padding-top:calc(64px + env(safe-area-inset-top,0
 /* Unified PDF action group */
 #studyViewer .viewerActionGroup{display:inline-flex;align-items:center;flex:0 0 auto;gap:0;padding:2px;background:#f0eaf6;border:1px solid #e2d9ed;border-radius:10px;color:#7954a4}
 #studyViewer .viewerTools .viewerActionGroup button{display:inline-flex;align-items:center;justify-content:center;gap:5px;height:40px;min-height:40px;min-width:40px;padding:6px 9px;font-size:14px;line-height:1;color:#7954a4;background:transparent;border:0;border-radius:7px;box-shadow:none}
-#studyViewer .viewerActionGroup #vu,#studyViewer .viewerActionGroup #bl{position:relative;margin-left:5px}
-#studyViewer .viewerActionGroup #vu::before,#studyViewer .viewerActionGroup #bl::before{content:"";position:absolute;left:-3px;top:9px;bottom:9px;width:1px;background:#dcd2e8}
+#studyViewer .viewerActionGroup #bl{position:relative;margin-left:5px}
+#studyViewer .viewerActionGroup #bl::before{content:"";position:absolute;left:-3px;top:9px;bottom:9px;width:1px;background:#dcd2e8}
 #studyViewer .viewerTools .viewerActionGroup button:hover{background:#e4d9ef}#studyViewer .viewerTools .viewerActionGroup button:active{background:#d9c9e9}#studyViewer .viewerActionGroup button:focus-visible{outline:2px solid #7954a4;outline-offset:-2px}#studyViewer .viewerActionGroup svg{flex:none;pointer-events:none}
 
 /* PDF action toolbar: icon-only, preserve existing controls and handlers. */
